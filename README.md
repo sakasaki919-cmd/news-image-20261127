@@ -1,8 +1,8 @@
 # news-image-20261127 — THE GLOBAL HERALD
 
 [![news-image-20261127](https://make.fun/badge/news-image-20261127.svg)](https://make.fun/bounty/news-image-20261127)
-[![rank](https://make.fun/badge/sakasaki919-cmd/news-image-20261127/rank.svg)](https://make.fun/bounty/news-image-20261127)
-[![reward](https://make.fun/badge/sakasaki919-cmd/news-image-20261127/reward.svg)](https://make.fun/bounty/news-image-20261127)
+[![rank](https://make.fun/badge/news-image-20261127/sakasaki919-cmd/news-image-20261127/rank.svg)](https://make.fun/bounty/news-image-20261127)
+[![reward](https://make.fun/badge/news-image-20261127/sakasaki919-cmd/news-image-20261127/reward.svg)](https://make.fun/bounty/news-image-20261127)
 
 A one-image summary of the world news of Friday 27 November 2026, drawn as
 the front page of **THE GLOBAL HERALD**.
